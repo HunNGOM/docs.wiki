@@ -1,0 +1,1 @@
+Itt a use case-ek listája.
