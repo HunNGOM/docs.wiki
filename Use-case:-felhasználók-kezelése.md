@@ -31,6 +31,18 @@ A hierarchia figyelembe vételével a jogosultsági szintek a következő módon
 
 A felhasználók self-service módon regisztrálnak a rendszerbe, ezért csupán a megfelelő alapszervezethez kell őket rendelni, és a jogosultsági szintjüket beállítani. (todo: tisztázni, hogy ez hogyan történhet az Azure Portal használatával)
 
-# 2. Felhasználó módosítása
+Szükséges jog: admin
 
-A felhasználók 
+# 2. Felhasználó jogosultsági szintjének módosítása
+
+Szükséges jog: admin
+
+# 3. Felhasználó másik alapszervezethez rendelése
+
+Szükséges jog: admin mindkét alapszervezeten, azaz admin jog az alapszervezetek közös osén (todo: lehet, hogy nem lehet megcsinálni Azure AD B2C-vel!)
+
+# 4. Felhasználó "törlése"
+
+Igazából magát a felhasználót nem töröljük, hiszen saját magát regisztrálta, csupán a jogosulságait vesszük el és töröljük az alapszervezetbol.
+
+Szükséges jog: admin
