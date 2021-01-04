@@ -39,10 +39,10 @@ Szükséges jog: admin
 
 # 3. Felhasználó másik alapszervezethez rendelése
 
-Szükséges jog: admin mindkét alapszervezeten, azaz admin jog az alapszervezetek közös osén (todo: lehet, hogy nem lehet megcsinálni Azure AD B2C-vel!)
+Szükséges jog: admin mindkét alapszervezeten, azaz admin jog az alapszervezetek közös ősén (todo: lehet, hogy nem lehet megcsinálni Azure AD B2C-vel!)
 
 # 4. Felhasználó "törlése"
 
-Igazából magát a felhasználót nem töröljük, hiszen saját magát regisztrálta, csupán a jogosulságait vesszük el és töröljük az alapszervezetbol.
+Igazából magát a felhasználót nem töröljük, hiszen saját magát regisztrálta, csupán a jogosulságait vesszük el és töröljük az alapszervezetből.
 
 Szükséges jog: admin
